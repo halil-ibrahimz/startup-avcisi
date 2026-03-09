@@ -478,20 +478,20 @@ export default function App() {
   const { width, height } = useWindowSize();
   const totalCards = 10; // 10 cards per deck
 
-  // 1. Desteyi yükleme (Sadece oyun baxladıxında veya deste dexixtixinde çalıxır)
+  // 1. Desteyi yükleme (Sadece oyun başladığında veya deste değiştiğinde çalışır)
   useEffect(() => {
     const freshDeck = startupData[lang].slice(deckIndex * 10, (deckIndex + 1) * 10);
     setCards(freshDeck);
     /* eslint-disable-next-line react-hooks/exhaustive-deps */
   }, [deckIndex]);
 
-  // 2. Anlık Dil !evirisi (Sadece dil butonu tıklandıxında çalıxır)
+  // 2. Anlık Dil Çevirisi (Sadece dil butonu tıklandığında çalışır)
   useEffect(() => {
     setCards((prevCards) => {
-      // Exer masada kart yoksa ixlemi atla
+      // Eğer masada kart yoksa işlemi atla
       if (!prevCards || prevCards.length === 0) return prevCards;
 
-      // Masada kalan kartları yeni dildeki exdexerleriyle dexixtir (Hepsini yeniden ekleme!)
+      // Masada kalan kartları yeni dildeki eşdeğerleriyle değiştir (Hepsini yeniden ekleme!)
       return prevCards.map(card => {
         const translatedCard = startupData[lang].find(c => c.id === card.id);
         return translatedCard || card;
@@ -585,7 +585,7 @@ export default function App() {
 
   const dynamicBgStyle = getDynamicBackgroundStyle();
 
-  // Sadece ekranda kart kalmadıxında sonucu hesapla
+  // Sadece ekranda kart kalmadığında sonucu hesapla
   const resultData = cards.length === 0 ? getResultData() : null;
 
   return (
