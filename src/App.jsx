@@ -674,7 +674,7 @@ export default function App() {
             animate={{ scale: 1, opacity: 1 }}
             transition={{ type: "spring", bounce: 0.5 }}
           >
-            <div className="w-32 h-32 mx-auto mb-4">
+            <div className="w-44 h-44 mx-auto mb-4">
               <img src={resultData?.image} alt="rank" className="w-full h-full object-contain drop-shadow-lg" />
             </div>
             <h3 className="text-2xl font-black text-gray-900 mb-1">
