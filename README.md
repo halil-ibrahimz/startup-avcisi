@@ -1,16 +1,42 @@
-# React + Vite
+# 🚀 Startup Avcısı (Startup Matcher)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Canlı Demo](https://img.shields.io/badge/🌐_Canlı_Demo-startupmatcher.vercel.app-6366F1?style=for-the-badge)](https://startupmatcher.vercel.app/)
 
-Currently, two official plugins are available:
+**İyi bir yatırımcı mısın? Fikirleri değerlendir, kendini test et!**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Girişim fikirlerini yatırımcı gözüyle analiz edip karar verebileceğin, akıcı animasyonlarla desteklenmiş interaktif web uygulaması.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Özellikler
 
-## Expanding the ESLint configuration
+* **Yatırımcı Simülasyonu:** Karşına çıkan girişim fikirlerini değerlendirerek yatırım kararları alma.
+* **Akıcı Mikro Animasyonlar:** `framer-motion` ve `react-confetti` ile zenginleştirilmiş kart geçişleri ve geri bildirim efektleri.
+* **Modern & Responsive Arayüz:** Tailwind CSS v4 ile hem masaüstü hem mobil cihazlarda temiz görünüm.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Kullanılan Teknolojiler
+
+* **React 19** + **Vite**
+* **Tailwind CSS v4**
+* **Framer Motion** · **Lucide React** · **Heroicons** · **React Confetti**
+
+---
+
+## 🚀 Yerelde Çalıştırma
+
+```bash
+npm install
+npm run dev
+```
+
+Üretim derlemesi için:
+
+```bash
+npm run build
+```
+
+---
+
+**Geliştirici:** [Halil İbrahim Yıkılmaz](https://github.com/halil-ibrahimz)
